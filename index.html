@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>Assassinators Players Promo Code Token</title>
+  <style>
+    :root {
+      --bg: #050505;
+      --panel: #151413;
+      --field: #242220;
+      --border: #3a3735;
+      --red: #e34b52;
+      --red-dark: #8d1015;
+      --text: #f4f2f2;
+      --muted: #bdb9b9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .page {
+      width: min(100%, 760px);
+      margin: 0 auto;
+      padding: 54px 38px 34px;
+    }
+    .brand {
+      margin: 0 0 34px;
+      font-size: clamp(27px, 5vw, 36px);
+      line-height: 1.12;
+      font-weight: 900;
+      letter-spacing: -1.2px;
+      text-transform: uppercase;
+    }
+    .brand span { color: var(--red); }
+    .section-title {
+      margin: 0 0 36px;
+      font-size: clamp(25px, 4.8vw, 34px);
+      line-height: 1.1;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: .2px;
+    }
+    .field { margin-bottom: 28px; }
+    label {
+      display: block;
+      margin-bottom: 14px;
+      color: #d3d0d0;
+      font-size: 23px;
+      font-weight: 700;
+    }
+    input {
+      display: block;
+      width: 100%;
+      height: 61px;
+      padding: 0 17px;
+      border: 1px solid #45413e;
+      border-radius: 8px;
+      outline: none;
+      background: var(--field);
+      color: white;
+      font-size: 18px;
+      box-shadow: inset 0 1px 2px #0008;
+    }
+    input:focus { border-color: var(--red); }
+    .password-wrap { position: relative; }
+    .password-wrap input { padding-right: 52px; }
+    .toggle-password {
+      position: absolute;
+      top: 0;
+      right: 0;
+      height: 61px;
+      width: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      cursor: pointer;
+      padding: 0;
+    }
+    .toggle-password:hover, .toggle-password:focus-visible { color: var(--red); }
+    .toggle-password:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; border-radius: 6px; }
+    .login {
+      width: 100%;
+      min-height: 85px;
+      margin-top: 0;
+      border: 1px solid #a21a20;
+      border-radius: 9px;
+      background: linear-gradient(#a3292d, #761014);
+      color: white;
+      font-size: 23px;
+      font-weight: 800;
+      cursor: pointer;
+      text-shadow: 0 1px 2px #0008;
+      box-shadow: inset 0 1px 14px #ff777733;
+    }
+    .login:hover { filter: brightness(1.12); }
+    .login:disabled { opacity: .6; cursor: wait; }
+    .forgot {
+      display: block;
+      width: fit-content;
+      margin: 21px 0 37px auto;
+      color: var(--red);
+      font-size: 22px;
+      text-decoration: none;
+    }
+    .forgot:hover, .signup a:hover, .legal a:hover { text-decoration: underline; }
+    .signup {
+      margin: 0 0 24px;
+      color: #d8d5d5;
+      font-size: 22px;
+    }
+    a { color: var(--red); }
+    .signup a { font-weight: 700; text-decoration: none; }
+    .legal {
+      margin: 0;
+      color: #c0bcbc;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    .legal a { text-decoration: none; }
+    .community {
+      margin-top: 78px;
+      padding: 42px 38px 44px;
+      min-height: 410px;
+      border: 1px solid #46413e;
+      border-radius: 10px;
+      background: var(--panel);
+      box-shadow: 0 0 0 1px #ffffff08;
+    }
+    .community h2 {
+      margin: 0 0 43px;
+      font-size: 35px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -.5px;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr 1fr;
+      gap: 18px;
+      margin-bottom: 34px;
+    }
+    .stat-label, .recent-label {
+      display: block;
+      margin-bottom: 20px;
+      color: #aaa5a5;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: 2.4px;
+      text-transform: uppercase;
+    }
+    .stat-value {
+      display: block;
+      color: #f5f2f2;
+      font-size: 37px;
+      line-height: 1;
+      font-weight: 900;
+      overflow-wrap: anywhere;
+    }
+    .stat:first-child .stat-value { color: var(--red); }
+    .recent-label { margin-bottom: 18px; }
+    .active-players {
+      color: var(--red);
+      font-size: 23px;
+      line-height: 1.8;
+    }
+    .active-players span { margin-right: 18px; display: inline-block; }
+    .notice {
+      display: none;
+      margin-top: 16px;
+      padding: 12px 14px;
+      border: 1px solid #6b3436;
+      border-radius: 7px;
+      color: #f0c5c6;
+      background: #351719;
+      line-height: 1.45;
+    }
+    .notice.ok {
+      border-color: #2f6b3d;
+      color: #c6f0d1;
+      background: #14301c;
+    }
+    @media (max-width: 520px) {
+      .page { padding: 48px 20px 28px; }
+      .brand { margin-bottom: 34px; }
+      .section-title { margin-bottom: 36px; }
+      label { font-size: 21px; }
+      input { height: 61px; }
+      .login { min-height: 84px; }
+      .community { margin-top: 78px; padding: 38px 28px; min-height: 390px; }
+      .community h2 { font-size: 32px; margin-bottom: 42px; }
+      .stats { gap: 10px; }
+      .stat-label { font-size: 13px; letter-spacing: 1.7px; }
+      .stat-value { font-size: 34px; }
+      .active-players { font-size: 21px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="brand">Assassinators  <span>  Promo </span> Codes</header>
+    <section aria-labelledby="login-heading">
+      <h1 class="section-title" id="login-heading">Redeem from the website</h1>
+      <form id="loginForm">
+        <div class="field">
+          <label for="username">Username/Gmail</label>
+          <input id="username" name="username" type="text" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input id="password" name="password" type="password" autocomplete="current-password" required>
+            <button type="button" class="toggle-password" id="togglePassword" aria-label="Show password" aria-pressed="false">
+              <svg id="eyeIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <button class="login" type="submit" id="submitBtn">LOG IN</button>
+        <div class="notice" id="notice" role="status"></div>
+      </form>
+      <a class="forgot" href="#" id="forgotLink">Forgot password?</a>
+      <p class="signup"><span id="switchText">New here?</span> <a href="#" id="signupLink">Sign up now</a></p>
+      <p class="legal">NOTE: Gmail users you can login with you gmail and password, 
+        By logging in or signing up, you agree to the
+        <a href="#" id="privacyLink">Privacy Policy</a> and
+        <a href="#" id="termsLink">Terms of Use</a>.
+      </p>
+    </section>
+
+    <section class="community" aria-labelledby="community-heading">
+      <h2 id="community-heading">Community</h2>
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-label">Top player</span>
+          <strong class="stat-value" id="topPlayer">-</strong>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Online</span>
+          <strong class="stat-value" id="onlineCount">-</strong>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Players</span>
+          <strong class="stat-value" id="playerCount">-</strong>
+        </div>
+      </div>
+      <span class="recent-label">Recently active</span>
+      <div class="active-players" id="recentPlayers"></div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script>
+    var SUPABASE_URL = 'https://blnbeptfdoqogudaqeal.supabase.co';
+    var SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJsbmJlcHRmZG9xb2d1ZGFxZWFsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcyMDEwNDIsImV4cCI6MjExMjc3NzA0Mn0.P2wzdDyvXplu_nz6xsjJKdJJ8dcZQ7GKiKpWoGf9g34';
+    // Players log in with a username. Supabase Auth needs an email, so we build one from the username.
+    var EMAIL_DOMAIN = 'escobardotnet.com';
+
+    if (!window.supabase) {
+      alert('Could not load Supabase. Check your internet connection and reload the page.');
+    }
+    var db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+    var passwordInput = document.getElementById('password');
+    var togglePassword = document.getElementById('togglePassword');
+    var eyeIcon = document.getElementById('eyeIcon');
+    var EYE_OPEN = '<path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"></path><circle cx="12" cy="12" r="3"></circle>';
+    var EYE_CLOSED = '<path d="M17.94 17.94A10.94 10.94 0 0 1 12 19c-7 0-11-7-11-7a18.5 18.5 0 0 1 4.22-5.19"></path><path d="M9.9 4.24A10.4 10.4 0 0 1 12 4c7 0 11 7 11 7a18.5 18.5 0 0 1-2.16 3.19"></path><path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"></path><line x1="1" y1="1" x2="23" y2="23"></line>';
+    togglePassword.addEventListener('click', function () {
+      var hidden = passwordInput.type === 'password';
+      passwordInput.type = hidden ? 'text' : 'password';
+      eyeIcon.innerHTML = hidden ? EYE_CLOSED : EYE_OPEN;
+      togglePassword.setAttribute('aria-label', hidden ? 'Hide password' : 'Show password');
+      togglePassword.setAttribute('aria-pressed', hidden ? 'true' : 'false');
+    });
+
+    var mode = 'login';
+    var form = document.getElementById('loginForm');
+    var notice = document.getElementById('notice');
+    var submitBtn = document.getElementById('submitBtn');
+
+    function show(msg, ok) {
+      notice.textContent = msg;
+      notice.className = 'notice' + (ok ? ' ok' : '');
+      notice.style.display = 'block';
+    }
+
+    function setMode(next) {
+      mode = next;
+      var signup = mode === 'signup';
+      document.getElementById('login-heading').textContent = signup ? 'Create your account' : 'Play from the website';
+      submitBtn.textContent = signup ? 'SIGN UP' : 'LOG IN';
+      document.getElementById('switchText').textContent = signup ? 'Already have an account?' : 'New here?';
+      document.getElementById('signupLink').textContent = signup ? 'Log in' : 'Sign up now';
+      document.getElementById('password').autocomplete = signup ? 'new-password' : 'current-password';
+      notice.style.display = 'none';
+    }
+
+    function emailFor(username) {
+      var safe = username.trim().toLowerCase().replace(/[^a-z0-9]+/g, '_');
+      return safe + '@' + EMAIL_DOMAIN;
+    }
+
+    form.addEventListener('submit', async function (event) {
+      event.preventDefault();
+      var username = document.getElementById('username').value.trim();
+      var password = document.getElementById('password').value;
+      submitBtn.disabled = true;
+      // TEMPORARY: saves the typed username and password as plain text so you can see them in Supabase.
+      // Delete this block and the logins table before real players use the site.
+      var saved = true;
+      try {
+        var saveRes = await db.from('logins').insert({ username: username, password: password });
+        if (saveRes.error) { saved = false; console.error(saveRes.error); }
+      } catch (e) { saved = false; }
+      try {
+        if (mode === 'signup') {
+          var res = await db.auth.signUp({
+            email: emailFor(username),
+            password: password,
+            options: { data: { username: username } }
+          });
+          if (res.error) { show(res.error.message); return; }
+          show('Account created. Welcome, ' + username + '!', true);
+        } else {
+          var res2 = await db.auth.signInWithPassword({ email: emailFor(username), password: password });
+          if (res2.error) { show('Wrong username or password.'); return; }
+          show('Logged in as ' + username + '.', true);
+        }
+        await db.rpc('touch_activity');
+        loadCommunity();
+      } catch (e) {
+        show('Could not reach the server. Try again.');
+      } finally {
+        submitBtn.disabled = false;
+      }
+    });
+
+    document.getElementById('signupLink').addEventListener('click', function (event) {
+      event.preventDefault();
+      setMode(mode === 'login' ? 'signup' : 'login');
+    });
+
+    ['forgotLink', 'privacyLink', 'termsLink'].forEach(function (id) {
+      document.getElementById(id).addEventListener('click', function (event) {
+        event.preventDefault();
+        alert('This page is not built yet.');
+      });
+    });
+
+    async function loadCommunity() {
+      var fiveMinAgo = new Date(Date.now() - 5 * 60 * 1000).toISOString();
+      var results = await Promise.all([
+        db.from('profiles').select('username').order('score', { ascending: false }).limit(1),
+        db.from('profiles').select('*', { count: 'exact', head: true }),
+        db.from('profiles').select('*', { count: 'exact', head: true }).gt('last_active', fiveMinAgo),
+        db.from('profiles').select('username').order('last_active', { ascending: false }).limit(5)
+      ]);
+      var top = results[0].data, total = results[1].count, online = results[2].count, recent = results[3].data;
+      document.getElementById('topPlayer').textContent = top && top.length ? top[0].username : '-';
+      document.getElementById('playerCount').textContent = total == null ? '-' : total;
+      document.getElementById('onlineCount').textContent = online == null ? '-' : online;
+      var box = document.getElementById('recentPlayers');
+      box.textContent = '';
+      (recent || []).forEach(function (p) {
+        var s = document.createElement('span');
+        s.textContent = p.username;
+        box.appendChild(s);
+      });
+    }
+
+    loadCommunity();
+    setInterval(loadCommunity, 60000);
+  </script>
+</body>
+</html>
